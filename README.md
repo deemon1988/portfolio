@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💼 Портфолио Дмитрия Турейко
+# 💼 Моё портфолио: сайты, чат-боты и веб-приложения
 
 ### Сайты, чат-боты и CRM для бизнеса в сфере услуг
 
@@ -141,9 +141,9 @@
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ВАШ_НИК)
-[![ВКонтакте](https://img.shields.io/badge/ВКонтакте-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/ВАШ_ПРОФИЛЬ)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ВАШ_EMAIL)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Dmitry_T_88)
+[![ВКонтакте](https://img.shields.io/badge/ВКонтакте-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/deemon1912)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dmn72835@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deemon1988)
 
 </div>
