@@ -8,7 +8,7 @@
 
 [![Открыть лендинг](https://img.shields.io/badge/🌐_Открыть_лендинг-F7C325?style=for-the-badge&logoColor=black)](https://candid-valkyrie-91bd55.netlify.app/)
 
-<img src="https://raw.githubusercontent.com/deemon1988/chelyabinsk-karkas-landing/main/images/hero-house.jpg" alt="Первый экран лендинга УралКаркасСтрой" width="720">
+<img src="images/hero-house.jpg" alt="Первый экран лендинга УралКаркасСтрой" width="720">
 
 </div>
 
