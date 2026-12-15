@@ -7,7 +7,6 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Каталог+типовых+проектов+домов;Этапы+строительства+и+прозрачная+смета;Заявка+на+инженерный+расчёт+за+1+день)
 
 [![Открыть лендинг](https://img.shields.io/badge/🌐_Открыть_лендинг-F7C325?style=for-the-badge&logoColor=black)](https://candid-valkyrie-91bd55.netlify.app/)
-[![Код проекта](https://img.shields.io/badge/Код_на_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deemon1988/chelyabinsk-karkas-landing)
 
 <img src="https://raw.githubusercontent.com/deemon1988/chelyabinsk-karkas-landing/main/images/hero-house.jpg" alt="Первый экран лендинга УралКаркасСтрой" width="720">
 
@@ -124,8 +123,13 @@
 
 | | |
 |:---|:---|
-| 🌐 **Живой лендинг** | [candid-valkyrie-91bd55.netlify.app](https://candid-valkyrie-91bd55.netlify.app/) |
-| 💻 **Исходный код** | [chelyabinsk-karkas-landing](https://github.com/deemon1988/chelyabinsk-karkas-landing) |
+Откройте страницу и пройдите путь посетителя: выберите проект, посмотрите этапы строительства и примеры работ, откройте форму расчёта. Лендинг адаптирован под телефон, поэтому его удобно смотреть и на смартфоне.
+
+<div align="center">
+
+[![Открыть лендинг](https://img.shields.io/badge/🌐_Открыть_лендинг-F7C325?style=for-the-badge&logoColor=black)](https://candid-valkyrie-91bd55.netlify.app/)
+
+</div>
 
 > 📌 Это самостоятельный демонстрационный проект. Название компании, проекты домов и данные на странице использованы для показа работы.
 
