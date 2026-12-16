@@ -14,10 +14,6 @@
 
 <img src="images/01-overview.png" alt="Обзор агентства в TutorFlow" width="900">
 
-[![Открыть онлайн-демо](https://img.shields.io/badge/🌐_Открыть_онлайн--демо-0F766E?style=for-the-badge)](https://tutorflow-demo-qh56.onrender.com/)
-
-Демо закрыто паролем, запросите его у меня.
-
 </div>
 
 ---
