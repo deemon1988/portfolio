@@ -16,7 +16,7 @@
 
 ## 🧭 Содержание
 
-[Задача](#-задача) · [Что сделал](#-что-сделал) · [Структура страницы](#-структура-страницы) · [Как работает заявка](#-как-работает-заявка) · [Проверка](#-проверка) · [Что посмотреть](#-что-посмотреть) · [Инструменты](#-инструменты)
+[Задача](#-задача) · [Что сделал](#-что-сделал) · [Структура страницы](#-структура-страницы) · [Как работает заявка](#-как-работает-заявка) · [Проверка](#-проверка) · [Инструменты](#-инструменты) · [Что посмотреть](#-что-посмотреть)
 
 ## 🎯 Задача
 
@@ -85,11 +85,18 @@
 
 ---
 
+## 🧰 Инструменты
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+---
+
 ## 👀 Что посмотреть
 
 Откройте лендинг и пройдите путь посетителя: оцените первый экран, посмотрите преимущества площадки и перейдите к форме по кнопке «Получить расчёт и даты». Для просмотра форму отправлять не нужно.
-
-На Netlify доступна ранняя версия. Актуальный каталог залов, таймлайн, FAQ и обновлённая форма показаны на скриншотах выше.
 
 <div align="center">
 
@@ -98,13 +105,6 @@
 </div>
 
 ---
-
-## 🧰 Инструменты
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 <div align="center">
 
