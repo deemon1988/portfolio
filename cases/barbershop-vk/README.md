@@ -6,7 +6,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Виртуальный+администратор+Марк;Запись%2C+перенос+и+отмена+в+диалоге;Свободные+окна+из+календаря+мастера;Персональные+данные+не+уходят+в+ИИ)
 
-<img src="images/cover.png" alt="Чат-бот «Здоровый Лось»: экраны диалога" width="900">
+<img src="images/banner-1.jpg" alt="Чат-бот «Здоровый Лось»: экраны диалога" width="900">
 
 </div>
 
