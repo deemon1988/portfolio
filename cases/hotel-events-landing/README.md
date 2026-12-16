@@ -100,7 +100,7 @@
 
 <div align="center">
 
-[![Открыть лендинг](https://img.shields.io/badge/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BB%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3-D45112?style=for-the-badge&logo=netlify&logoColor=white)](https://stately-malabi-ef1141.netlify.app/)
+[![Открыть лендинг](https://img.shields.io/badge/%F0%9F%8C%90_%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BB%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3-D45112?style=for-the-badge)](https://stately-malabi-ef1141.netlify.app/)
 
 </div>
 
