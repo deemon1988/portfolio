@@ -64,14 +64,14 @@
 
 **01. Главное меню**
 
-<img src="images/slide-01-menu.png" alt="Слайд 1. Главное меню чат-бота">
+<img src="images/slide-01-menu.jpg" alt="Слайд 1. Главное меню чат-бота">
 
 </td>
 <td width="50%" valign="top">
 
 **02. ИИ-консультант**
 
-<img src="images/slide-02-ai.png" alt="Слайд 2. ИИ-консультант для клиентов">
+<img src="images/slide-02-ai.jpg" alt="Слайд 2. ИИ-консультант для клиентов">
 
 </td>
 </tr>
@@ -80,14 +80,14 @@
 
 **03. Услуги и цены**
 
-<img src="images/slide-03-services.png" alt="Слайд 3. Услуги и цены">
+<img src="images/slide-03-services.jpg" alt="Слайд 3. Услуги и цены">
 
 </td>
 <td width="50%" valign="top">
 
 **04. Онлайн-запись**
 
-<img src="images/slide-04-booking.png" alt="Слайд 4. Удобная онлайн-запись">
+<img src="images/slide-04-booking.jpg" alt="Слайд 4. Удобная онлайн-запись">
 
 </td>
 </tr>
@@ -96,14 +96,14 @@
 
 **05. Подтверждение записи**
 
-<img src="images/slide-05-confirmation.png" alt="Слайд 5. Подтверждение записи">
+<img src="images/slide-05-confirmation.jpg" alt="Слайд 5. Подтверждение записи">
 
 </td>
 <td width="50%" valign="top">
 
 **06. Управление записями**
 
-<img src="images/slide-06-manage.png" alt="Слайд 6. Управление записями">
+<img src="images/slide-06-manage.jpg" alt="Слайд 6. Управление записями">
 
 </td>
 </tr>
@@ -112,7 +112,7 @@
 
 **07. Технологии и архитектура**
 
-<img src="images/slide-07-tech.png" alt="Слайд 7. Технологии проекта и архитектура">
+<img src="images/slide-07-tech.jpg" alt="Слайд 7. Технологии проекта и архитектура">
 
 </td>
 </tr>
