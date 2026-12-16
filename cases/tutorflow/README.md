@@ -156,7 +156,7 @@ sequenceDiagram
 
 ## Скриншоты
 
-Все скриншоты сняты на вымышленных данных.
+Скриншоты сняты в закрытом демо на Render. Все данные вымышлены, оплату и выплаты приложение имитирует.
 
 ### Руководитель и менеджер
 
@@ -176,14 +176,12 @@ sequenceDiagram
 | **Страница оплаты родителя** | **Мои выплаты** |
 | ![Оплата](images/07-parent-payment.png) | ![Выплаты](images/08-tutor-payouts.png) |
 
-### Мобильная версия
+### Вход и кабинет репетитора
 
-<table>
-<tr>
-<td width="50%" align="center"><b>Меню</b><br><img src="images/09-mobile-menu.png" alt="Мобильное меню" width="260"></td>
-<td width="50%" align="center"><b>Занятия</b><br><img src="images/10-mobile-calendar.png" alt="Занятия на телефоне" width="260"></td>
-</tr>
-</table>
+| | |
+|:---|:---|
+| **Выбор роли** | **Личное расписание репетитора** |
+| ![Выбор роли в демо TutorFlow](images/09-role-selection.png) | ![Расписание и напоминания в кабинете репетитора](images/10-tutor-calendar.png) |
 
 ---
 
