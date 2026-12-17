@@ -12,7 +12,7 @@
 ![Данные](https://img.shields.io/badge/данные-вымышленные-6B7280?style=flat-square)
 ![Формат](https://img.shields.io/badge/формат-демо_для_портфолио-6B7280?style=flat-square)
 
-<img src="screenshots/board.png" alt="Доска заявок в Монтаж.План" width="900">
+<img src="screenshots/board.jpg" alt="Доска заявок в Монтаж.План" width="900">
 
 [![Открыть онлайн-демо](https://img.shields.io/badge/🌐_Открыть_онлайн--демо-1E3A8A?style=for-the-badge)](https://montazh-plan-demo.onrender.com/)
 
@@ -154,16 +154,16 @@ sequenceDiagram
 | | |
 |:---|:---|
 | **Доска заявок** | **Календарь выездов** |
-| ![Доска заявок](screenshots/board.png) | ![Календарь выездов](screenshots/calendar.png) |
+| ![Доска заявок](screenshots/board.jpg) | ![Календарь выездов](screenshots/calendar.jpg) |
 | **Клиенты и объекты** | **Карточка заявки** |
-| ![Клиенты](screenshots/clients.png) | ![Карточка заявки](screenshots/request.png) |
+| ![Клиенты](screenshots/clients.jpg) | ![Карточка заявки](screenshots/request.jpg) |
 
 ### Исполнители
 
 | | |
 |:---|:---|
 | **Кабинет инженера** | **Кабинет бригадира** |
-| ![Кабинет инженера](screenshots/engineer.png) | ![Кабинет бригадира](screenshots/crew.png) |
+| ![Кабинет инженера](screenshots/engineer.jpg) | ![Кабинет бригадира](screenshots/crew.jpg) |
 
 ### Мобильная версия
 
@@ -171,8 +171,8 @@ sequenceDiagram
 
 <table>
 <tr>
-<td width="50%" align="center"><b>Заявки</b><br><img src="screenshots/mobile-board.png" alt="Доска на телефоне" width="260"></td>
-<td width="50%" align="center"><b>Календарь</b><br><img src="screenshots/mobile-calendar.png" alt="Календарь на телефоне" width="260"></td>
+<td width="50%" align="center"><b>Заявки</b><br><img src="screenshots/mobile-board.jpg" alt="Доска на телефоне" width="260"></td>
+<td width="50%" align="center"><b>Календарь</b><br><img src="screenshots/mobile-calendar.jpg" alt="Календарь на телефоне" width="260"></td>
 </tr>
 </table>
 
