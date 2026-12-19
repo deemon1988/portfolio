@@ -4,7 +4,7 @@
 
 ### Новогодний заезд 18+ в камерной гостинице: понятное предложение и заявка на даты
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=9A3412&center=true&vCenter=true&width=700&lines=Лендинг+для+отеля+и+новогодних+заездов;Понятное+предложение+и+форма+заявки+на+даты;Адаптивная+вёрстка+под+телефон" alt="Typing SVG" />
+<img src="images/typing.svg" alt="Новогодний лендинг гостиницы: заявка на даты и мобильная версия" width="700">
 
 <a href="images/hero.jpg"><img src="images/hero.jpg" alt="Первый экран лендинга «Кирпичная слобода»" width="720"></a>
 
