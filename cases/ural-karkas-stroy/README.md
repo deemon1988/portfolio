@@ -109,8 +109,58 @@
 
 Нажмите на снимок, чтобы открыть его в полном размере.
 
-| | |
-| :---: | :---: |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<strong>Первый экран на компьютере</strong><br>
+Условия строительства и кнопки расчёта сразу видны рядом с фотографией дома.<br><br>
+<a href="images/desktop-hero.jpg"><img src="images/desktop-hero.jpg" alt="Первый экран на компьютере" width="400"></a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<strong>Первый экран на телефоне</strong><br>
+На узком экране предложение и кнопки идут перед фотографией. Снимок сделан при ширине 390 px.<br><br>
+<a href="images/mobile-viewport.jpg"><img src="images/mobile-viewport.jpg" alt="Первый экран на телефоне" width="180"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<strong>Каталог проектов</strong><br>
+Четыре проекта можно сравнить по площади, планировке и цене. Фильтры помогают сузить выбор.<br><br>
+<a href="images/catalog.jpg"><img src="images/catalog.jpg" alt="Каталог проектов" width="400"></a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<strong>Этапы строительства</strong><br>
+Шесть этапов от фундамента до сдачи. Для каждого показаны срок и ориентир по стоимости. Суммы по этапам складываются в 2,85 млн ₽, цену самого доступного проекта.<br><br>
+<a href="images/stages.jpg"><img src="images/stages.jpg" alt="Этапы строительства" width="400"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<strong>Качество и подбор проекта</strong><br>
+Слева ответы на инженерные сомнения: утепление, снеговая нагрузка, гарантия 10 лет. Справа посетитель задаёт площадь, этажность, фундамент и срок начала, а затем переходит к заявке на расчёт.<br><br>
+<a href="images/project-selector.jpg"><img src="images/project-selector.jpg" alt="Блок о качестве и форма подбора проекта" width="400"></a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<strong>Примеры работ</strong><br>
+На карточках объектов можно переключаться между кадрами «До», «В процессе» и «После».<br><br>
+<a href="images/built-houses.jpg"><img src="images/built-houses.jpg" alt="Примеры работ" width="400"></a>
+
+</td>
+</tr>
+</table>
+
+---: | :---: |
 | <strong>Первый экран на компьютере</strong><br>Условия строительства и кнопки расчёта сразу видны рядом с фотографией дома.<br><br><a href="images/desktop-hero.jpg"><img src="images/desktop-hero.jpg" alt="Первый экран на компьютере" width="400"></a> | <strong>Первый экран на телефоне</strong><br>На узком экране предложение и кнопки идут перед фотографией. Снимок сделан при ширине 390 px.<br><br><a href="images/mobile-viewport.jpg"><img src="images/mobile-viewport.jpg" alt="Первый экран на телефоне" width="180"></a> |
 | <strong>Каталог проектов</strong><br>Четыре проекта можно сравнить по площади, планировке и цене. Фильтры помогают сузить выбор.<br><br><a href="images/catalog.jpg"><img src="images/catalog.jpg" alt="Каталог проектов" width="400"></a> | <strong>Этапы строительства</strong><br>Шесть этапов от фундамента до сдачи. Для каждого показаны срок и ориентир по стоимости.<br><br><a href="images/stages.jpg"><img src="images/stages.jpg" alt="Этапы строительства" width="400"></a> |
 | <strong>Подбор проекта</strong><br>Посетитель задаёт площадь, этажность, тип фундамента и срок начала работы, а затем переходит к заявке на расчёт.<br><br><a href="images/project-selector.jpg"><img src="images/project-selector.jpg" alt="Подбор проекта" width="400"></a> | <strong>Примеры работ</strong><br>На карточках объектов можно переключаться между кадрами «До», «В процессе» и «После».<br><br><a href="images/built-houses.jpg"><img src="images/built-houses.jpg" alt="Примеры работ" width="400"></a> |
@@ -133,8 +183,6 @@
 
 ## 👀 Что посмотреть
 
-| | |
-|:---|:---|
 Откройте страницу и пройдите путь посетителя: выберите проект, посмотрите этапы строительства и примеры работ, откройте форму расчёта. Лендинг адаптирован под телефон, поэтому его удобно смотреть и на смартфоне.
 
 <div align="center">
