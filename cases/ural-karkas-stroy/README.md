@@ -107,29 +107,13 @@
 
 ## 📸 Скриншоты
 
-### Первый экран на компьютере
+Нажмите на снимок, чтобы открыть его в полном размере.
 
-<img src="images/desktop-hero.jpg" alt="Первый экран с предложением и кнопками расчёта" width="960">
-
-### Каталог проектов
-
-<img src="images/catalog.jpg" alt="Четыре проекта домов с фильтрами и характеристиками" width="960">
-
-### Этапы строительства
-
-<img src="images/stages.jpg" alt="Шесть этапов строительства и блок фиксации стоимости" width="960">
-
-### Подбор проекта
-
-<img src="images/project-selector.jpg" alt="Блок качества и подбор проекта по параметрам" width="960">
-
-### Примеры работ
-
-<img src="images/built-houses.jpg" alt="Карточки объектов с переключением этапов строительства" width="960">
-
-### Первый экран на телефоне
-
-<img src="images/mobile-viewport.jpg" alt="Мобильная версия первого экрана при ширине 390 px" width="390">
+| | |
+| :---: | :---: |
+| <strong>Первый экран на компьютере</strong><br>Условия строительства и кнопки расчёта сразу видны рядом с фотографией дома.<br><br><a href="images/desktop-hero.jpg"><img src="images/desktop-hero.jpg" alt="Первый экран на компьютере" width="400"></a> | <strong>Первый экран на телефоне</strong><br>На узком экране предложение и кнопки идут перед фотографией. Снимок сделан при ширине 390 px.<br><br><a href="images/mobile-viewport.jpg"><img src="images/mobile-viewport.jpg" alt="Первый экран на телефоне" width="180"></a> |
+| <strong>Каталог проектов</strong><br>Четыре проекта можно сравнить по площади, планировке и цене. Фильтры помогают сузить выбор.<br><br><a href="images/catalog.jpg"><img src="images/catalog.jpg" alt="Каталог проектов" width="400"></a> | <strong>Этапы строительства</strong><br>Шесть этапов от фундамента до сдачи. Для каждого показаны срок и ориентир по стоимости.<br><br><a href="images/stages.jpg"><img src="images/stages.jpg" alt="Этапы строительства" width="400"></a> |
+| <strong>Подбор проекта</strong><br>Посетитель задаёт площадь, этажность, тип фундамента и срок начала работы, а затем переходит к заявке на расчёт.<br><br><a href="images/project-selector.jpg"><img src="images/project-selector.jpg" alt="Подбор проекта" width="400"></a> | <strong>Примеры работ</strong><br>На карточках объектов можно переключаться между кадрами «До», «В процессе» и «После».<br><br><a href="images/built-houses.jpg"><img src="images/built-houses.jpg" alt="Примеры работ" width="400"></a> |
 
 ---
 
