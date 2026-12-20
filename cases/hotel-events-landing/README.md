@@ -9,7 +9,11 @@
 <img src="images/hero.png" alt="Первый экран лендинга мероприятий с фотографией банкетного зала" width="720">
 
 </div>
+<div align="center">
 
+[![Открыть лендинг](https://img.shields.io/badge/🌐_Открыть_лендинг-D45112?style=for-the-badge)](https://stately-malabi-ef1141.netlify.app/)
+
+</div>
 ---
 
 ## 🧭 Содержание
