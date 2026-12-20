@@ -4,7 +4,7 @@
 
 ### Лендинг загородного бутик-отеля с двумя сезонными темами
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=527A62&center=true&vCenter=true&width=700&lines=Загородный+отель+в+сосновом+бору;«Лесной+дзен»+и+«Новый+год»+на+одной+странице;Выбор+дома+и+заявка+на+бронь" alt="Typing SVG" />
+<img src="images/typing.svg" alt="Загородный отель: две темы, выбор дома и заявка на бронь" width="700">
 
 <br>
 
@@ -12,7 +12,7 @@
 
 <br><br>
 
-<a href="https://bespoke-gecko-354699.netlify.app/"><img src="images/hero-house.jpg" alt="Дом в сосновом бору с первого экрана лендинга" width="720"></a>
+<a href="https://bespoke-gecko-354699.netlify.app/"><img src="images/theme-zen.jpg" alt="Первый экран лендинга в теме «Лесной дзен»" width="720"></a>
 
 </div>
 
@@ -87,7 +87,7 @@
 | **Дома** | A-Frame «Сосновый мыс», шале «Лесная тишина», барнхаус «Хвоя Гранд» | Сравнить варианты по гостям, площади и цене |
 | **Акция** | Подарок за проживание от двух ночей | Подтолкнуть к более длинному заезду |
 | **Как добраться** | 50 минут от города по асфальту, карта и ориентиры | Убрать страх дороги |
-| **Отзывы** | Три отзыва гостей | Добавить доверия |
+| **Отзывы** | Три демонстрационных отзыва | Показать возможное оформление блока |
 | **Бронирование** | Форма заявки, контакты, время заезда и выезда | Оставить запрос или связаться с отелем |
 
 ---
@@ -99,60 +99,60 @@
     <td width="50%" valign="top">
       <strong>Тема «Лесной дзен»</strong><br>
       Первый экран в основном оформлении.<br><br>
-      <a href="images/theme-zen.png"><img src="images/theme-zen.png" alt="Тема Лесной дзен" width="400"></a>
+      <a href="images/theme-zen.jpg"><img src="images/theme-zen.jpg" alt="Тема «Лесной дзен»" width="400"></a>
     </td>
     <td width="50%" valign="top">
       <strong>Тема «Новый год»</strong><br>
       Тот же экран после переключения темы.<br><br>
-      <a href="images/theme-newyear.png"><img src="images/theme-newyear.png" alt="Тема Новый год" width="400"></a>
+      <a href="images/theme-newyear.jpg"><img src="images/theme-newyear.jpg" alt="Тема «Новый год»" width="400"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Проблемы и решение</strong><br>
-      Три боли гостя и три ответа на них.<br><br>
-      <a href="images/benefits.png"><img src="images/benefits.png" alt="Проблемы и решение" width="400"></a>
+      <strong>Уединение и комфорт</strong><br>
+      Как сайт показывает приватность, тепло и питание с доставкой в дом.<br><br>
+      <a href="images/comfort.jpg"><img src="images/comfort.jpg" alt="Уединение и комфорт" width="400"></a>
     </td>
     <td width="50%" valign="top">
-      <strong>Дома</strong><br>
-      Карточки трёх вариантов: гости, площадь, цена за ночь.<br><br>
-      <a href="images/houses.png"><img src="images/houses.png" alt="Карточки домов" width="400"></a>
+      <strong>Каталог домов</strong><br>
+      Три варианта размещения: вместимость, площадь и цена за ночь.<br><br>
+      <a href="images/houses.jpg"><img src="images/houses.jpg" alt="Каталог домов" width="400"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Акция</strong><br>
-      Подарок за проживание от двух ночей.<br><br>
-      <a href="images/promo.png"><img src="images/promo.png" alt="Акция" width="400"></a>
+      <strong>Планировка и оснащение</strong><br>
+      Обратная сторона карточки A-Frame с деталями.<br><br>
+      <a href="images/house-details.jpg"><img src="images/house-details.jpg" alt="Планировка и оснащение" width="400"></a>
     </td>
+    <td width="50%" valign="top">
+      <strong>Условия акции</strong><br>
+      Когда к заявке добавляется подарок.<br><br>
+      <a href="images/promo.jpg"><img src="images/promo.jpg" alt="Условия акции" width="400"></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>Форма бронирования</strong><br>
-      Дом, даты, гости, имя, телефон и согласие.<br><br>
-      <a href="images/booking-form.png"><img src="images/booking-form.png" alt="Форма бронирования" width="400"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Заявка принята</strong><br>
-      Сообщение после отправки формы.<br><br>
-      <a href="images/success.png"><img src="images/success.png" alt="Заявка принята" width="400"></a>
+      Выбор дома, дат и гостей, расчёт стоимости. Заявка не отправлялась.<br><br>
+      <a href="images/booking-form.jpg"><img src="images/booking-form.jpg" alt="Форма бронирования" width="400"></a>
     </td>
     <td width="50%" valign="top">
-      <strong>Карта и отзывы</strong><br>
-      Как добраться и что говорят гости.<br><br>
-      <a href="images/map-reviews.png"><img src="images/map-reviews.png" alt="Карта и отзывы" width="400"></a>
+      <strong>Блок отзывов</strong><br>
+      Пример оформления. Отзывы в демонстрационном проекте вымышлены.<br><br>
+      <a href="images/reviews.jpg"><img src="images/reviews.jpg" alt="Блок отзывов" width="400"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>Первый экран на телефоне</strong><br>
-      Мобильная версия.<br><br>
-      <a href="images/mobile-hero.png"><img src="images/mobile-hero.png" alt="Мобильная версия, первый экран" width="400"></a>
+      Оффер, переключатель темы и переход к бронированию.<br><br>
+      <a href="images/mobile-hero.jpg"><img src="images/mobile-hero.jpg" alt="Первый экран на телефоне" width="320"></a>
     </td>
     <td width="50%" valign="top">
       <strong>Форма на телефоне</strong><br>
-      Поля и расчёт стоимости в мобильной версии.<br><br>
-      <a href="images/mobile-form.png"><img src="images/mobile-form.png" alt="Мобильная версия, форма" width="400"></a>
+      Расчёт и поля заявки в одну колонку.<br><br>
+      <a href="images/mobile-form.jpg"><img src="images/mobile-form.jpg" alt="Форма на телефоне" width="320"></a>
     </td>
   </tr>
 </table>
