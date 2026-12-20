@@ -4,15 +4,11 @@
 
 ### Лендинг загородного бутик-отеля с двумя сезонными темами
 
-<img src="images/typing.svg" alt="Загородный отель: две темы, выбор дома и заявка на бронь" width="700">
+![Загородный отель: две темы, выбор дома и заявка на бронь](images/typing.svg)
 
-<br>
+[![Открыть лендинг](https://img.shields.io/badge/🌐_Открыть_лендинг-315A45?style=for-the-badge)](https://bespoke-gecko-354699.netlify.app/)
 
-<a href="https://bespoke-gecko-354699.netlify.app/"><img src="https://img.shields.io/badge/🌐_Открыть_лендинг-315A45?style=for-the-badge" alt="Открыть лендинг"></a>
-
-<br><br>
-
-<a href="https://bespoke-gecko-354699.netlify.app/"><img src="images/theme-zen.jpg" alt="Первый экран лендинга в теме «Лесной дзен»" width="720"></a>
+<img src="images/theme-zen.jpg" alt="Первый экран лендинга в теме «Лесной дзен»" width="720">
 
 </div>
 
