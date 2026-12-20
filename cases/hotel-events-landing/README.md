@@ -6,14 +6,13 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D45112&center=true&vCenter=true&width=700&lines=Конференции%2C+форумы+и+банкеты;Залы%2C+питание+и+проживание;Заявка+на+расчёт+и+свободные+даты)
 
+[![Открыть лендинг](https://img.shields.io/badge/🌐_Открыть_лендинг-D45112?style=for-the-badge)](https://stately-malabi-ef1141.netlify.app/)
+
 <img src="images/hero.png" alt="Первый экран лендинга мероприятий с фотографией банкетного зала" width="720">
 
 </div>
-<div align="center">
 
-[![Открыть лендинг](https://img.shields.io/badge/🌐_Открыть_лендинг-D45112?style=for-the-badge)](https://stately-malabi-ef1141.netlify.app/)
 
-</div>
 ---
 
 ## 🧭 Содержание
