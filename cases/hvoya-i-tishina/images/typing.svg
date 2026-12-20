@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="34" viewBox="0 0 700 34" role="img" aria-labelledby="title">
+  <title id="title">Загородный отель: две сезонные темы, выбор дома и заявка на бронь</title>
+  <style>
+    text { font: 600 20px system-ui, sans-serif; fill: #315A45; }
+    .line { opacity: 0; animation: type 9s linear infinite; }
+    .one { opacity: 1; }
+    .two { animation-delay: 3s; }
+    .three { animation-delay: 6s; }
+    @keyframes type {
+      0% { opacity: 1; clip-path: inset(0 100% 0 0); }
+      12% { opacity: 1; clip-path: inset(0); }
+      31% { opacity: 1; clip-path: inset(0); }
+      33.333% { opacity: 0; clip-path: inset(0); }
+      100% { opacity: 0; clip-path: inset(0); }
+    }
+    @media (prefers-color-scheme: dark) { text { fill: #A5CFB1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line { animation: none; }
+      .one { opacity: 1; }
+    }
+  </style>
+  <text class="line one" x="350" y="24" text-anchor="middle">Загородный отель в сосновом бору</text>
+  <text class="line two" x="350" y="24" text-anchor="middle">«Лесной дзен» и «Новый год»</text>
+  <text class="line three" x="350" y="24" text-anchor="middle">Выбор дома и заявка на бронь</text>
+</svg>
