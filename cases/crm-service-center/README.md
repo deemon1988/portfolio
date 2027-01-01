@@ -4,7 +4,7 @@
  
 ### CRM-трекер для сервисного центра: приём техники, ремонт, запчасти и контроль результата
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=B45309&center=true&vCenter=true&width=700&lines=CRM+для+сервисного+центра;Приём+техники%2C+мастера%2C+запчасти+и+акты;Три+роли%3A+менеджер%2C+мастер%2C+руководитель;Каждое+действие+остаётся+в+истории+заказа" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=B45309&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=CRM%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%3B%D0%9F%D1%80%D0%B8%D1%91%D0%BC%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8%2C%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B0%2C%20%D0%B7%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%B8%20%D0%B0%D0%BA%D1%82%D1%8B%3B%D0%A2%D1%80%D0%B8%20%D1%80%D0%BE%D0%BB%D0%B8%3A%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%2C%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%2C%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%3B%D0%9A%D0%B0%D0%B6%D0%B4%D0%BE%D0%B5%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5%20%D0%BE%D1%81%D1%82%D0%B0%D1%91%D1%82%D1%81%D1%8F%20%D0%B2%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0" alt="Бегущая строка CRM «Контур сервиса»" />
  
 <br>
  
@@ -146,7 +146,6 @@ flowchart TB
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
  
-Версия исходников для скриншотов: [73d2fcf](https://github.com/deemon1988/crm-service-center/tree/73d2fcf9d6964786541c8b872016ee3d74293f1a).
  
 ---
  
